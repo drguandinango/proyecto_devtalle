@@ -41,12 +41,13 @@ import ContactPage from '@modules/landing/pages/ContactPage.vue'
         <RouterLink :to="'/Pricing'"> Pricing </RouterLink>
 
         <RouterLink to="/Contact">Contact  </RouterLink>
+        <RouterLink to="/auth">  ddd</RouterLink>
       </nav>
     </header>
     <!-- Fin Header -->
 
     <!-- Main -->
-    <main class="flex-1 flex items-center justify-center py-6">
+    <main class="flex-1 flex items-center justify-center">
       <RouterView />
     </main>
     <!-- Fin Main -->

@@ -30,6 +30,13 @@ export const router = createRouter({
           component: ()=>import('@modules/landing/pages/PricingPage.vue'),
         },
 
+        ////nuevo login
+
+  {
+          path: '/auth',
+/*           name: 'Pricing',
+ */          component: ()=>import('../auth/pages/LoginPage.vue'),
+        },
   ],
 });
 export default router;
