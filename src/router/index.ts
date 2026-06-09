@@ -35,7 +35,7 @@ export const router = createRouter({
   {
           path: '/auth',
 /*           name: 'Pricing',
- */          component: ()=>import('../auth/pages/LoginPage.vue'),
+ */          component: ()=>import('@modules/auth/pages/LoginPage.vue'),
         },
   ],
 });
